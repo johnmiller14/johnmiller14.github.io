@@ -23,6 +23,8 @@ Supervisors: Dr. Mette Olufsen, Dr. Radmila Sazdanovic
 
 Hypoxia-induced pulmonary hypertension (HPH) is an incurable and life threatening disease, linked to disorders like COPD. Diagnosis of HPH is invasive, but advances in CT imaging offer a less invasive alternative. This exploratory study uses Topological Data Analysis, Shape Analysis, and the extraction of key geometric features to study how morphology of mice lung change in disease. This framework creates an adaptable pipeline going from micro-CT imaging to feature extraction to classification that can be applied to other organ/disease models. 
 
+Pre-print available [here](https://arxiv.org/abs/2610.40344)!
+
 ## Related Presentations
 * [2026 Joint Math Meetings](https://drive.google.com/file/d/1xvE55cjLOj5DhOZTZIEANV7zrB_wg1z-/view?usp=sharing), Washington, D.C.
 * 2025 North Carolina State Summer Research Symposium, Raleigh, NC
